@@ -1,4 +1,4 @@
-# Best Ward Spots from The International 2026
+# Dota 2 Best Ward Spots from The International 2026
 
 A screenshot-first reference based directly on RoJack's original video and public Miro board.
 
