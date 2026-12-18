@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dota 2 Best Ward Spots from The International 2026</title>
+<meta name="description" content="A screenshot-first browser for RoJack's TI 2026 ward spots: Radiant, Dire, extra placements, and video notes.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👁</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+    <div class="wrap">
+        <h1>Dota 2 Best Ward Spots <span>from The International 2026</span></h1>
+        <p class="lede">A screenshot-first reference based on
+            <a href="https://www.youtube.com/watch?v=59S_PYrXT6c" target="_blank" rel="noopener">RoJack's video</a> and
+            <a href="https://miro.com/app/board/uXjVHsXFYaI=/" target="_blank" rel="noopener">public Miro board</a>.
+            The blue overlay shows each Observer Ward's revealed area.</p>
+        <nav class="tabs" role="tablist">
+            <button role="tab" data-tab="radiant">Radiant <b id="n-radiant"></b></button>
+            <button role="tab" data-tab="dire">Dire <b id="n-dire"></b></button>
+            <button role="tab" data-tab="extra">Extra <b id="n-extra"></b></button>
+            <button role="tab" data-tab="video">Video notes <b id="n-video"></b></button>
+        </nav>
+    </div>
+</header>
+
+<main class="wrap">
+    <div class="toolbar" id="toolbar">
+        <div class="chips" id="chips"></div>
+        <input id="q" type="search" placeholder="Filter by ID or name…" aria-label="Filter ward spots">
+    </div>
+    <p class="intro" id="intro"></p>
+    <div id="view" aria-live="polite"><p class="status">Loading…</p></div>
+</main>
+
+<footer class="wrap foot">
+    <p>Ward selection, original screenshots, video analysis, and the Miro board are credited to
+        <a href="https://www.youtube.com/@RoJack4848" target="_blank" rel="noopener">RoJack</a>.
+        Player names, team marks, Dota 2 footage, and game assets remain the property of their respective owners.
+        This is an unofficial, non-commercial archival and indexing project; it is not affiliated with RoJack, Valve, or The International.
+        No license is granted for third-party media.</p>
+    <p><a id="src-link" href="https://github.com/highestop/dota2-best-ward-spots-from-the-international-2026/blob/main/SOURCES.md">Sources and methodology</a> ·
+        <a href="https://github.com/highestop/dota2-best-ward-spots-from-the-international-2026">GitHub repository</a></p>
+</footer>
+
+<dialog id="lb" aria-label="Screenshot viewer">
+    <button class="lb-close" data-act="close" aria-label="Close">×</button>
+    <button class="lb-nav prev" data-act="prev" aria-label="Previous">‹</button>
+    <figure>
+        <img id="lb-img" alt="">
+        <figcaption><strong id="lb-title"></strong><span id="lb-note"></span><em id="lb-pos"></em></figcaption>
+    </figure>
+    <button class="lb-nav next" data-act="next" aria-label="Next">›</button>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
