@@ -147,6 +147,10 @@ For a Miro-only update:
 - Do not delete or replace multiple assets automatically after a large unexplained source-count drop.
 - Do not overwrite a higher-quality local image with a preview or lower-resolution resource.
 
+## Browsing site
+
+`site/` holds a static GitHub Pages viewer, and `.github/workflows/pages.yml` deploys it with `docs/` and `assets/` on every push to `main`. The viewer parses the Markdown in `docs/` at runtime, so keep the existing heading and table-row formats, or update `site/app.js` in the same change. After a docs change, confirm that the tab counts on the site still match the baseline.
+
 ## Validation before proposing an update
 
 - Confirm that every local Markdown link resolves.

@@ -10,6 +10,8 @@ This repository stores its own optimized copies of the source screenshots, so th
 
 ## Browse the guide
 
+Browse every screenshot online at **[highestop.github.io/dota2-best-ward-spots-from-the-international-2026](https://highestop.github.io/dota2-best-ward-spots-from-the-international-2026/)**, with side and section filters, search, and a full-size viewer. The Markdown guides below remain the source of truth.
+
 - [Video walkthrough notes](docs/video-guide.md) — timestamped placement, vision, and dewarding advice from the 5:15 video
 - [Radiant-side spots](docs/radiant.md) — 28 screenshots grouped by top, mid, bottom, and Quelling Blade sections
 - [Dire-side spots](docs/dire.md) — 22 screenshots grouped by top, mid, bottom, and Quelling Blade sections
